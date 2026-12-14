@@ -61,9 +61,9 @@ The **Real-Time Topology Mapping & Observability** market is estimated at **$12.
 
 ## 🔧 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Prometheus](https://github.com/prometheus/prometheus)** | [![Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social)](https://github.com/prometheus/prometheus/stargazers) **68.4k** | The de-facto standard for metrics collection and querying; powers Kiali, Thanos, Cortex, and most Kubernetes observability stacks. While not a topology mapper itself, its service discovery and metric federation enable topology inference. |
 | **[Jaeger](https://github.com/jaegertracing/jaeger)** | [![Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social)](https://github.com/jaegertracing/jaeger/stargazers) **23.5k** | CNCF Graduated distributed tracing platform; provides service dependency graphs from trace data. Integrates with Kiali, Grafana, and service meshes for topology visualization. |
